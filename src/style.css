@@ -1,0 +1,48 @@
+body{
+    background-color: black;
+}
+.image-card {
+    height: 450px;
+    width:30%;
+    border: 2px solid saddlebrown ;
+    text-align: center;
+    flex-basis: 30%;
+    background-color: black;
+    color: white;
+    
+}
+.image-card:hover{
+    transform: scale(1.05);
+    transition:  0.3s ease-in-out;
+    box-shadow: rgba(248, 245, 245, 0.24) 0px 3px 8px;
+    
+}
+.image-card img{
+    height: 70%;
+    width:100%;
+}
+.gallery-container{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.gallery{
+ text-align: center;
+}
+.gallery h1{
+    color: saddlebrown;
+}
+@media screen and (max-width: 600px) {
+    .image-card {
+    height: 350px;
+    width:60%;
+    border: 2px solid saddlebrown ;
+    text-align: center;
+    flex-basis:70%;
+    background-color: black;
+    color: white;
+    
+}
+    
+}
